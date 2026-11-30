@@ -8,7 +8,7 @@ Concert RSS/Atom feeds, generated automatically by scraping [petzi.ch](https://w
 
 Scrape venue pages on Petzi, extract concert details (title, date, description, images, ticket links, genres, prices), build Atom 1.0 feeds, and publish them to an S3 bucket. Runs daily via EventBridge.
 
-**Runtime:** Node.js 22.x on AWS Lambda.
+**Runtime:** Node.js 24.x on AWS Lambda.
 
 ## Multi-feed
 
@@ -61,7 +61,7 @@ npm run test:coverage # with coverage report
 
 ## Tech Stack
 
-- **Runtime:** Node.js 22.x (native `fetch`)
+- **Runtime:** Node.js 24.x (native `fetch`)
 - **Lambda:** AWS Lambda, triggered daily by EventBridge (`cron(0 7 * * ? *)`)
 - **Storage:** S3 bucket serving `atom.xml` with public read
 - **Parsing:** `node-html-parser` (lightweight, no transitive deps)

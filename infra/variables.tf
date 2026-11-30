@@ -31,7 +31,7 @@ variable "lambda_timeout" {
 variable "feeds_config" {
   description = "JSON array of feed configurations"
   type        = string
-  default     = "[{\"organiserUrl\":\"https://www.petzi.ch/fr/organiser/143/\",\"s3Key\":\"feeds/pont-rouge-atom.xml\"},{\"organiserUrl\":\"https://www.petzi.ch/fr/organiser/11/\",\"s3Key\":\"feeds/ptr-usine-atom.xml\"}]"
+  default     = "[{\"organiserUrl\":\"https://www.petzi.ch/fr/organiser/143/\",\"s3Key\":\"feeds/pont-rouge-atom.xml\"},{\"organiserUrl\":\"https://www.petzi.ch/fr/organiser/11/\",\"s3Key\":\"feeds/ptr-usine-atom.xml\"},{\"organiserUrl\":\"https://www.petzi.ch/fr/organiser/54/\",\"s3Key\":\"feeds/docks-atom.xml\"},{\"organiserUrl\":\"https://www.petzi.ch/fr/organiser/21/\",\"s3Key\":\"feeds/undertown-atom.xml\"},{\"organiserUrl\":\"https://www.petzi.ch/fr/organiser/15/\",\"s3Key\":\"feeds/leromandie-atom.xml\"},{\"organiserUrl\":\"https://www.petzi.ch/fr/organiser/20/\",\"s3Key\":\"feeds/nouveaumonde-atom.xml\"},{\"organiserUrl\":\"https://www.petzi.ch/fr/organiser/461704/\",\"s3Key\":\"feeds/labille-atom.xml\"},{\"organiserUrl\":\"https://www.petzi.ch/fr/organiser/29/\",\"s3Key\":\"feeds/frison-atom.xml\"}]"
 }
 
 variable "feed_url" {
